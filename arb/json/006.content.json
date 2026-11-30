@@ -2249,6 +2249,13 @@
 "preferred_label": "حَابِر"
 },
 {
+"id": "person:Eber.4",
+"type": "person",
+"confidence": 0.619,
+"match_method": "scored",
+"preferred_label": "عَابِر"
+},
+{
 "id": "person:Eber.2",
 "type": "person",
 "confidence": 0.619,
@@ -2257,13 +2264,6 @@
 },
 {
 "id": "person:Eber",
-"type": "person",
-"confidence": 0.619,
-"match_method": "scored",
-"preferred_label": "عَابِر"
-},
-{
-"id": "person:Eber.4",
 "type": "person",
 "confidence": 0.619,
 "match_method": "scored",
@@ -8051,18 +8051,18 @@
 ],
 "acai": [
 {
-"id": "group:Harod",
-"type": "group",
-"confidence": 1.0,
-"match_method": "scored",
-"preferred_label": "ٱلْحَرُودِيُّونَ"
-},
-{
 "id": "place:Harod",
 "type": "place",
 "confidence": 1.0,
 "match_method": "scored",
 "preferred_label": "حَرُودُ"
+},
+{
+"id": "group:Harod",
+"type": "group",
+"confidence": 1.0,
+"match_method": "scored",
+"preferred_label": "ٱلْحَرُودِيُّونَ"
 }
 ]
 }

@@ -14518,18 +14518,18 @@
 "preferred_label": "हेगे"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.589,
-"match_method": "scored",
-"preferred_label": "घर"
-},
-{
 "id": "keyterm:Appoint",
 "type": "keyterm",
 "confidence": 0.589,
 "match_method": "scored",
 "preferred_label": "नियुक्त करना"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.589,
+"match_method": "scored",
+"preferred_label": "घर"
 }
 ]
 }
@@ -15201,6 +15201,13 @@
 "preferred_label": "हेबेर"
 },
 {
+"id": "person:Eber.4",
+"type": "person",
+"confidence": 0.619,
+"match_method": "scored",
+"preferred_label": "एबेर"
+},
+{
 "id": "person:Eber.2",
 "type": "person",
 "confidence": 0.619,
@@ -15209,13 +15216,6 @@
 },
 {
 "id": "person:Eber",
-"type": "person",
-"confidence": 0.619,
-"match_method": "scored",
-"preferred_label": "एबेर"
-},
-{
-"id": "person:Eber.4",
 "type": "person",
 "confidence": 0.619,
 "match_method": "scored",
@@ -16079,18 +16079,18 @@
 ],
 "acai": [
 {
-"id": "group:Harod",
-"type": "group",
-"confidence": 1.0,
-"match_method": "scored",
-"preferred_label": "हरोदी"
-},
-{
 "id": "place:Harod",
 "type": "place",
 "confidence": 1.0,
 "match_method": "scored",
 "preferred_label": "हरोद"
+},
+{
+"id": "group:Harod",
+"type": "group",
+"confidence": 1.0,
+"match_method": "scored",
+"preferred_label": "हरोदी"
 }
 ]
 }
