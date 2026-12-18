@@ -1715,14 +1715,14 @@
 "preferred_label": "Ramá"
 },
 {
-"id": "place:Ramah.3",
+"id": "place:Ramah.4",
 "type": "place",
 "confidence": 0.6071,
 "match_method": "scored",
 "preferred_label": "Ramá"
 },
 {
-"id": "place:Ramah.4",
+"id": "place:Ramah.3",
 "type": "place",
 "confidence": 0.6071,
 "match_method": "scored",
@@ -3279,18 +3279,18 @@
 "preferred_label": "Recabe"
 },
 {
-"id": "person:Rechab",
-"type": "person",
-"confidence": 0.6372,
-"match_method": "scored",
-"preferred_label": "Recabe"
-},
-{
 "id": "group:Rechab",
 "type": "group",
 "confidence": 0.6372,
 "match_method": "scored",
 "preferred_label": "recabitas"
+},
+{
+"id": "person:Rechab",
+"type": "person",
+"confidence": 0.6372,
+"match_method": "scored",
+"preferred_label": "Recabe"
 }
 ]
 }
@@ -14927,7 +14927,22 @@
 }
 ],
 "resource": [],
-"acai": []
+"acai": [
+{
+"id": "person:Rufus.2",
+"type": "person",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "Rufo"
+},
+{
+"id": "person:Rufus",
+"type": "person",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "Rufo"
+}
+]
 }
 },
 {

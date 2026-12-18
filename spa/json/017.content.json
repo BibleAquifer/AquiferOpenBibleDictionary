@@ -7716,6 +7716,13 @@
 "confidence": 1.0,
 "match_method": "content_id",
 "preferred_label": "gentiles"
+},
+{
+"id": "realia:Temple",
+"type": "realia",
+"confidence": 0.6856,
+"match_method": "scored",
+"preferred_label": "Templo"
 }
 ]
 }
@@ -13891,7 +13898,15 @@
 }
 ],
 "resource": [],
-"acai": []
+"acai": [
+{
+"id": "place:Perga",
+"type": "place",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "Perge"
+}
+]
 }
 },
 {
@@ -14643,7 +14658,15 @@
 "language": "spa"
 }
 ],
-"acai": []
+"acai": [
+{
+"id": "fauna:Dog",
+"type": "fauna",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "perro"
+}
+]
 }
 },
 {
@@ -21642,18 +21665,18 @@
 "preferred_label": "plato"
 },
 {
-"id": "realia:Bowl.2",
-"type": "realia",
-"confidence": 0.6727,
-"match_method": "scored",
-"preferred_label": "plato hondo"
-},
-{
 "id": "realia:Plate.2",
 "type": "realia",
 "confidence": 0.6727,
 "match_method": "scored",
 "preferred_label": "plato"
+},
+{
+"id": "realia:Bowl.2",
+"type": "realia",
+"confidence": 0.6727,
+"match_method": "scored",
+"preferred_label": "plato hondo"
 }
 ]
 }

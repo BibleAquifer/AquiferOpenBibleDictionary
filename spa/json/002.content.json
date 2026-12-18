@@ -18038,18 +18038,18 @@
 "preferred_label": "altar"
 },
 {
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.7674,
-"match_method": "scored",
-"preferred_label": "altar del tabernáculo"
-},
-{
 "id": "realia:StoneAltar",
 "type": "realia",
 "confidence": 0.7674,
 "match_method": "scored",
 "preferred_label": "altar de piedra"
+},
+{
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.7674,
+"match_method": "scored",
+"preferred_label": "altar del tabernáculo"
 },
 {
 "id": "realia:TempleAltar",
@@ -41768,7 +41768,15 @@
 }
 ],
 "resource": [],
-"acai": []
+"acai": [
+{
+"id": "person:Ashpenaz",
+"type": "person",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "Aspenaz"
+}
+]
 }
 },
 {

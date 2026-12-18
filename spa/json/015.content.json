@@ -6190,7 +6190,15 @@
 "language": "spa"
 }
 ],
-"acai": []
+"acai": [
+{
+"id": "person:Nero",
+"type": "person",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "Nerón"
+}
+]
 }
 },
 {
@@ -9699,18 +9707,18 @@
 "preferred_label": "Puerta Nueva"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.5935,
-"match_method": "scored",
-"preferred_label": "Jehová"
-},
-{
 "id": "realia:House",
 "type": "realia",
 "confidence": 0.5935,
 "match_method": "scored",
 "preferred_label": "casa"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.5935,
+"match_method": "scored",
+"preferred_label": "Jehová"
 }
 ]
 }
