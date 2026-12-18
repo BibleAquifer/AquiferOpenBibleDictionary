@@ -16863,18 +16863,18 @@
 "preferred_label": "altar"
 },
 {
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.7674,
-"match_method": "scored",
-"preferred_label": "altar do tabernáculo"
-},
-{
 "id": "realia:StoneAltar",
 "type": "realia",
 "confidence": 0.7674,
 "match_method": "scored",
 "preferred_label": "altar de pedra"
+},
+{
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.7674,
+"match_method": "scored",
+"preferred_label": "altar do tabernáculo"
 },
 {
 "id": "realia:TempleAltar",
@@ -27253,18 +27253,18 @@
 "preferred_label": "Anrão"
 },
 {
-"id": "group:Amram",
-"type": "group",
-"confidence": 0.6571,
-"match_method": "scored",
-"preferred_label": "anramitas"
-},
-{
 "id": "person:Hemdan",
 "type": "person",
 "confidence": 0.6571,
 "match_method": "scored",
 "preferred_label": "Hendã"
+},
+{
+"id": "group:Amram",
+"type": "group",
+"confidence": 0.6571,
+"match_method": "scored",
+"preferred_label": "anramitas"
 }
 ]
 }
@@ -35368,18 +35368,18 @@
 "preferred_label": "Aroer"
 },
 {
-"id": "group:Ashtaroth",
-"type": "group",
-"confidence": 0.6267,
-"match_method": "scored",
-"preferred_label": "asteratitas"
-},
-{
 "id": "group:Aroer",
 "type": "group",
 "confidence": 0.6267,
 "match_method": "scored",
 "preferred_label": "aroeritas"
+},
+{
+"id": "group:Ashtaroth",
+"type": "group",
+"confidence": 0.6267,
+"match_method": "scored",
+"preferred_label": "asteratitas"
 }
 ]
 }
@@ -39492,7 +39492,15 @@
 }
 ],
 "resource": [],
-"acai": []
+"acai": [
+{
+"id": "person:Ashpenaz",
+"type": "person",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "Aspenaz"
+}
+]
 }
 },
 {
